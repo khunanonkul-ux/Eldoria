@@ -1,0 +1,6 @@
+{
+  "name": "Dan Sai Adventure",
+  "description": "An action-adventure game themed around the traditional Phi Ta Khon festival of Dan Sai, Loei, Thailand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
